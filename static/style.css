@@ -1,0 +1,46 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6fa;
+  color: #333;
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+  padding: 30px 60px;
+}
+
+h1 {
+  color: #0078d7;
+}
+
+form {
+  margin: 20px 0;
+}
+
+input[type="file"] {
+  margin: 10px 0;
+}
+
+button, .btn {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .btn:hover {
+  background: #005fa3;
+}
+
+a {
+  text-decoration: none;
+  color: #0078d7;
+}
